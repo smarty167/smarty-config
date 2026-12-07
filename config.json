@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T23:15:00+05:30",
+  "updated": "2026-12-07T23:20:00+05:30",
   "global": {
     "ads_enabled": true,
     "maintenance": "",
@@ -271,9 +271,9 @@
       "coins_multiplier": 1,
       "daily_reward_multiplier": 1,
       "promo": {
-        "enabled": false,
-        "title": "",
-        "url": "",
+        "enabled": true,
+        "title": "Try out",
+        "url": "https://kommodo.ai/i/KjV6U3746RPesBp1JH93",
         "icon": ""
       },
       "events": []
